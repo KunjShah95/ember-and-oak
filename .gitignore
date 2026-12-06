@@ -13,3 +13,5 @@ out/
 tsconfig.tsbuildinfo
 *.tsbuildinfo
 build-log.txt
+
+.vercel
