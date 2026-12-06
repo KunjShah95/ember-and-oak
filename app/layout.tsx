@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fraunces, Manrope } from "next/font/google";
 import "./globals.css";
 import { DishProvider } from "@/components/dishes/DishDialog";
+import { SITE_URL } from "@/lib/data";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -19,7 +20,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://emberandoak.example"),
+  metadataBase: new URL(SITE_URL),
   title: "Ember & Oak: Pure Vegetarian, Wood-Fired | VIP Road, Ahmedabad",
   description:
     "Ember & Oak is a pure vegetarian, fire-led restaurant on VIP Road, Ahmedabad. Eggless kitchen, Jain preparation on request, seasonal Gujarat produce cooked over oak and charcoal. Concept website by Srijan Studio.",
@@ -54,7 +55,7 @@ const jsonLd = {
   "@type": "Restaurant",
   name: "Ember & Oak",
   servesCuisine: ["Vegetarian", "Contemporary Indian", "Wood-fired"],
-  hasMenu: "https://emberandoak.example/#menu",
+  hasMenu: `${SITE_URL}/#menu`,
   priceRange: "₹₹",
   address: {
     "@type": "PostalAddress",
