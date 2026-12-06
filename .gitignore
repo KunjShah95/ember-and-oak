@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+*.log
+.DS_Store
+.env*.local
+.next-dev/
+.playwright-mcp/
+.next-build/
+.env
+.env*
+.vercel
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+build-log.txt
